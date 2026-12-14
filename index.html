@@ -1,0 +1,117 @@
+!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b18">
+<title>Pau Vidal Ferri | Portfolio personal</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#070b18;--panel:#10182b;--panel2:#121f38;--text:#f4f7ff;--muted:#a9b5ce;--blue:#43b7ff;--cyan:#75f0ff;--line:rgba(255,255,255,.1);--shadow:0 24px 70px rgba(0,0,0,.38)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:radial-gradient(ellipse at 75% 0%,#142c55 0,transparent 34%),var(--bg);color:var(--text);font-family:'DM Sans',Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(7,11,24,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-family:'Space Grotesk';font-weight:700;letter-spacing:.08em}.brand span{color:var(--cyan)}
+nav{display:flex;gap:24px;align-items:center}nav a{font-size:.9rem;color:var(--muted);transition:.2s}nav a:hover{color:white}
+.pill{border:1px solid rgba(117,240,255,.35);padding:9px 15px;border-radius:99px;color:var(--cyan)}
+.hero{min-height:670px;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:24px;padding:70px 0 84px;position:relative}
+.hero-copy{position:relative;z-index:2}.kicker{color:var(--cyan);font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif}h1{font-size:clamp(3.2rem,7vw,6.3rem);line-height:.96;letter-spacing:-.065em;margin:18px 0}
+h1 em{font-style:normal;color:var(--cyan);text-shadow:0 0 30px #43b7ff55}
+.hero-copy p{max-width:510px;color:var(--muted);font-size:1.08rem}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:12px;font-weight:700;transition:.25s}
+.btn-primary{background:linear-gradient(110deg,#168fff,#52dfff);color:#061020;box-shadow:0 10px 35px #168fff45}.btn-secondary{border:1px solid var(--line);background:#ffffff08}
+.btn:hover{transform:translateY(-4px);filter:brightness(1.12)}
+.hero-art{position:relative;perspective:1000px}.hero-art:before{content:"";position:absolute;inset:12% 4%;background:#167dff;filter:blur(90px);opacity:.2}
+.hero-art img{position:relative;width:100%;display:block;border-radius:28px;border:1px solid #6ccfff44;box-shadow:var(--shadow);transform:rotateY(-7deg) rotateX(2deg);transition:.5s}
+.hero-art:hover img{transform:rotateY(0) rotateX(0) translateY(-7px)}
+.float-tag{position:absolute;bottom:22px;left:-18px;padding:12px 17px;border-radius:14px;background:#0b1428eF;border:1px solid #65dfff66;box-shadow:var(--shadow);font-size:.85rem;color:var(--cyan)}
+.section{padding:82px 0}.section-head{margin-bottom:28px}.eyebrow{color:var(--blue);text-transform:uppercase;font-size:.75rem;font-weight:700;letter-spacing:.18em}
+h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:8px 0 12px;letter-spacing:-.04em}.intro{color:var(--muted);max-width:650px;margin:0}
+.indexbox{display:grid;grid-template-columns:.75fr 1.25fr;gap:28px;padding:26px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,#142443aa,#0e1629aa);box-shadow:var(--shadow)}
+.indexbox h3{font-size:1.3rem;margin:0}.indexbox p{color:var(--muted);margin:7px 0 0;font-size:.93rem}
+.indexlinks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.indexlinks a{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#ffffff06;color:#dce8ff;transition:.2s}
+.indexlinks a:hover{border-color:var(--cyan);background:#43b7ff12;transform:translateY(-2px)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:linear-gradient(145deg,#141f35,#0e1526);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 16px 45px #0002;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#43b7ff66}
+.card .num{font-family:'Space Grotesk';font-size:.8rem;color:var(--cyan);letter-spacing:.15em}
+.card h3{font-size:1.35rem;margin:10px 0}.card p{color:var(--muted);margin:0}
+.icon{font-size:1.55rem;margin-bottom:8px}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:250px 250px;gap:16px}
+.photo{position:relative;overflow:hidden;border-radius:20px;border:1px solid var(--line);background:#10182b}
+.photo:first-child{grid-row:span 2}.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.photo:hover img{transform:scale(1.06)}.photo:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#030712aa)}
+.photo span{position:absolute;z-index:1;bottom:16px;left:18px;font-weight:700}
+.smx{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.smx-visual{border-radius:22px;overflow:hidden;min-height:280px;border:1px solid var(--line)}
+.smx-visual img{width:100%;height:100%;object-fit:cover}
+.values{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.values span{padding:8px 12px;border:1px solid #43b7ff55;background:#43b7ff10;border-radius:99px;color:#bceeff;font-size:.85rem}
+.quote{margin-top:30px;padding:30px;border-radius:22px;background:linear-gradient(110deg,#0e4d83,#14264a);border:1px solid #75f0ff44;font-family:'Space Grotesk';font-size:clamp(1.2rem,2.4vw,1.8rem);text-align:center}
+footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:.9rem}
+@media(max-width:800px){.nav{height:auto;min-height:70px;flex-wrap:wrap;padding:14px 0}nav{width:100%;gap:14px;overflow:auto;padding-bottom:5px}nav a{white-space:nowrap}.hero{grid-template-columns:1fr;padding:55px 0}.hero-art{max-width:650px}.hero-art img{transform:none}.indexbox,.smx{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 180px}.photo:first-child{grid-row:span 2}}
+@media(max-width:480px){.wrap{width:91%}.gallery{grid-template-columns:1fr;grid-template-rows:260px 190px 190px 190px}.photo:first-child{grid-row:auto}.indexlinks{grid-template-columns:1fr}.float-tag{left:10px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio">PAU<span>.</span>VF</a>
+<nav><a href="#sobre-mi">Sobre mí</a><a href="#aficiones">Aficiones</a><a href="#smx">SMX</a><a href="#fotos">Fotos</a><a class="pill" href="#aportacion">Mi aportación</a></nav>
+</div></header>
+<main>
+<section class="wrap hero" id="inicio">
+<div class="hero-copy">
+<div class="kicker">Portfolio personal · Estudiante de SMX</div>
+<h1>Hola, soy<br><em>Pau Vidal</em><br>Ferri.</h1>
+<p>Me gusta aprender, descubrir cosas nuevas y seguir mejorando. Esta es mi pequeña presentación: quién soy, qué me gusta y qué quiero aportar.</p>
+<div class="actions"><a class="btn btn-primary" href="#sobre-mi">Explorar mi mundo <span>↗</span></a><a class="btn btn-secondary" href="#fotos">Ver mis fotos</a></div>
+</div>
+<div class="hero-art"><img src="portada-3d.jpg" alt="Ilustración 3D de portada con un personaje dando el pulgar arriba"><div class="float-tag">⚡ Creatividad · Tecnología · Actitud</div></div>
+</section>
+<div class="wrap">
+<div class="indexbox">
+<div><div class="eyebrow">En esta web</div><h3>Un poco sobre mí</h3><p>Cuatro ideas para conocerme mejor.</p></div>
+<div class="indexlinks"><a href="#sobre-mi">01 — Quién soy</a><a href="#aficiones">02 — Gustos y aficiones</a><a href="#smx">03 — Por qué estudio SMX</a><a href="#aportacion">04 — Qué puedo aportar</a></div>
+</div>
+</div>
+<section class="wrap section" id="sobre-mi">
+<div class="section-head"><div class="eyebrow">01 / Presentación</div><h2>¿Quién soy?</h2><p class="intro">Una persona con ganas de avanzar y aprender cada día.</p></div>
+<div class="card"><div class="icon">✦</div><h3>Esta es mi historia</h3><p>Soy una persona joven, con ganas de aprender cosas nuevas y mejorar cada día. Me considero una persona tranquila y responsable.</p></div>
+</section>
+<section class="wrap section" id="aficiones">
+<div class="section-head"><div class="eyebrow">02 / Tiempo libre</div><h2>Mis gustos y aficiones</h2><p class="intro">Disfruto de los pequeños planes y de compartir tiempo con la gente que me importa.</p></div>
+<div class="about-grid">
+<div class="card"><div class="icon">🎧</div><h3>Música</h3><p>Me gusta escuchar música y disfrutar de ella en mi tiempo libre.</p></div>
+<div class="card"><div class="icon">🎮</div><h3>Videojuegos</h3><p>Me entretiene jugar a videojuegos y pasar un buen rato.</p></div>
+<div class="card"><div class="icon">👥</div><h3>Amigos</h3><p>Me gusta salir con mis amigos y compartir buenos momentos.</p></div>
+<div class="card"><div class="icon">🌟</div><h3>Tiempo libre</h3><p>También disfruto desconectando y aprovechando mi tiempo libre.</p></div>
+</div>
+</section>
+<section class="wrap section" id="smx">
+<div class="section-head"><div class="eyebrow">03 / Mi formación</div><h2>¿Por qué estudio SMX?</h2></div>
+<div class="smx">
+<div class="card"><div class="icon">💻</div><h3>Mi interés por la informática</h3><p>Estoy estudiando SMX porque me gusta la informática y quiero aprender más sobre ordenadores, redes y tecnología para tener un buen futuro laboral.</p><div class="values"><span>Ordenadores</span><span>Redes</span><span>Tecnología</span><span>Futuro laboral</span></div></div>
+<div class="smx-visual"><img src="foto1.jpg" alt="Pau en su entorno de estudio"></div>
+</div>
+</section>
+<section class="wrap section" id="fotos">
+<div class="section-head"><div class="eyebrow">04 / Momentos</div><h2>Mi galería</h2><p class="intro">Algunos momentos con amigos y en mi día a día.</p></div>
+<div class="gallery">
+<div class="photo"><img src="foto2.jpg" alt="Pau con sus amigos"><span>Con amigos</span></div>
+<div class="photo"><img src="foto3.jpg" alt="Pau de compras con un amigo"><span>Un día cualquiera</span></div>
+<div class="photo"><img src="foto4.jpg" alt="Pau pasando tiempo con un amigo"><span>Buenos momentos</span></div>
+<div class="photo"><img src="foto1.jpg" alt="Pau descansando en una mesa"><span>En clase</span></div>
+</div>
+</section>
+<section class="wrap section" id="aportacion">
+<div class="section-head"><div class="eyebrow">05 / Mirando al futuro</div><h2>¿Qué puedo aportar al mundo?</h2></div>
+<div class="card"><div class="icon">🌍</div><h3>Hacerlo un poco mejor</h3><p>Creo que puedo aportar respeto, ayuda y amabilidad. También quiero utilizar mis conocimientos de informática para ayudar a otras personas y hacer que el mundo sea un poco mejor.</p><div class="values"><span>Respeto</span><span>Ayuda</span><span>Amabilidad</span></div></div>
+<div class="quote">“Aprender, ayudar y tratar bien a los demás: así también se cambia el mundo.”</div>
+</section>
+</main>
+<footer><div class="wrap">PAU VIDAL FERRI · Portfolio personal · Hecho con ganas de aprender ✦</div></footer>
+</body></html>
